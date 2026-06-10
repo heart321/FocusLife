@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 番茄钟专注页布局 — 核心计时页面 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- 模式标签 -->
+    <TextView
+        android:id="@+id/tv_mode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="专注中"
+        android:textColor="@color/focus_green"
+        android:textSize="@dimen/text_h2"
+        android:textStyle="bold"
+        android:letterSpacing="0.05" />
+
+    <!-- 循环次数 -->
+    <TextView
+        android:id="@+id/tv_cycle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="第 1 次"
+        android:textColor="@color/light_caption"
+        android:textSize="@dimen/text_caption" />
+
+    <!-- 环形进度条区域 -->
+    <FrameLayout
+        android:layout_width="@dimen/focus_ring_size"
+        android:layout_height="@dimen/focus_ring_size"
+        android:layout_marginTop="40dp">
+
+        <!-- 背景圆环 -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress_ring_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:indeterminate="false"
+            app:trackColor="#E0E0E0"
+            app:trackThickness="@dimen/focus_ring_width"
+            app:indicatorColor="@color/focus_green"
+            app:indicatorSize="0dp"
+            app:trackCornerRadius="8dp" />
+
+        <!-- 进度圆环 -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress_ring"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:indeterminate="false"
+            android:progress="0"
+            app:trackThickness="@dimen/focus_ring_width"
+            app:indicatorColor="@color/focus_green"
+            app:indicatorSize="0dp"
+            app:trackColor="@android:color/transparent" />
+
+        <!-- 中央计时数字 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_timer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="25:00"
+                android:textColor="@color/light_title"
+                android:textSize="@dimen/text_data_large"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- 按钮组 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- 开始按钮 -->
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:id="@+id/btn_start"
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:text="开始"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/focus_green"
+            app:cornerRadius="@dimen/corner_large"
+            app:icon="@android:drawable/ic_media_play" />
+
+        <!-- 暂停/继续按钮 -->
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:id="@+id/btn_pause"
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:layout_marginStart="16dp"
+            android:text="暂停"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:visibility="gone"
+            app:backgroundTint="@color/warm_orange"
+            app:cornerRadius="@dimen/corner_large"
+            app:icon="@android:drawable/ic_media_pause" />
+
+        <!-- 结束按钮 -->
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:id="@+id/btn_stop"
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:layout_marginStart="16dp"
+            android:text="结束"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:visibility="gone"
+            app:backgroundTint="@color/danger_red"
+            app:cornerRadius="@dimen/corner_large"
+            app:icon="@android:drawable/ic_delete" />
+    </LinearLayout>
+
+</LinearLayout>

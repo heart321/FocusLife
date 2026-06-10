@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ====== 品牌主色 ====== -->
+    <color name="focus_green">#76FF03</color>
+    <color name="focus_green_dark">#64DD17</color>
+    <color name="focus_green_light">#B2FF59</color>
+
+    <!-- ====== 功能辅助色 ====== -->
+    <color name="study_purple">#673AB7</color>
+    <color name="light_purple">#BB86FC</color>
+    <color name="warm_orange">#FF9800</color>
+    <color name="danger_red">#FF5252</color>
+
+    <!-- ====== 浅色主题 ====== -->
+    <color name="light_bg">#F5F7FA</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_title">#333333</color>
+    <color name="light_body">#666666</color>
+    <color name="light_caption">#888888</color>
+    <color name="light_shadow_dark">#D1D9E6</color>
+    <color name="light_shadow_light">#FFFFFF</color>
+
+    <!-- ====== 深色主题 ====== -->
+    <color name="dark_bg">#121212</color>
+    <color name="dark_secondary">#1E1E2E</color>
+    <color name="dark_title">#FFFFFF</color>
+    <color name="dark_body">#DDDDDD</color>
+    <color name="dark_caption">#AAAAAA</color>
+    <color name="dark_shadow_dark">#0A0A0A</color>
+    <color name="dark_shadow_light">#262626</color>
+
+    <!-- ====== 毛玻璃 ====== -->
+    <color name="glass_light_bg">#26FFFFFF</color>
+    <color name="glass_light_border">#1AFFFFFF</color>
+    <color name="glass_dark_bg">#26FFFFFF</color>
+    <color name="glass_dark_border">#1AFFFFFF</color>
+
+    <!-- ====== 优先级标识 ====== -->
+    <color name="priority_high">#FF5252</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_low">#76FF03</color>
+
+    <!-- ====== 状态色 ====== -->
+    <color name="status_todo">#FF9800</color>
+    <color name="status_in_progress">#673AB7</color>
+    <color name="status_done">#76FF03</color>
+
+    <!-- ====== 通用 ====== -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

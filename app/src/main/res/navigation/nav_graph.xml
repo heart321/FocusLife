@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 导航图 — Bottom Navigation 四个页面 -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <!-- 首页 -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.focuslife.app.ui.fragment.HomeFragment"
+        android:label="首页"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- 任务 -->
+    <fragment
+        android:id="@+id/navigation_tasks"
+        android:name="com.focuslife.app.ui.fragment.TaskFragment"
+        android:label="任务"
+        tools:layout="@layout/fragment_task" />
+
+    <!-- 专注 -->
+    <fragment
+        android:id="@+id/navigation_focus"
+        android:name="com.focuslife.app.ui.fragment.FocusFragment"
+        android:label="专注"
+        tools:layout="@layout/fragment_focus" />
+
+    <!-- 统计 -->
+    <fragment
+        android:id="@+id/navigation_statistics"
+        android:name="com.focuslife.app.ui.fragment.StatisticsFragment"
+        android:label="统计"
+        tools:layout="@layout/fragment_statistics" />
+
+</navigation>

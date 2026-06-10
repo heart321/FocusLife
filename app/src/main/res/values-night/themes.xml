@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ====== FocusLife 主主题（深色） ====== -->
+    <style name="Theme.FocusLife" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 主色 -->
+        <item name="colorPrimary">@color/focus_green</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/focus_green_dark</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+        <item name="colorSecondary">@color/light_purple</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSecondaryContainer">@color/study_purple</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <!-- 背景 -->
+        <item name="android:colorBackground">@color/dark_bg</item>
+        <item name="colorSurface">@color/dark_secondary</item>
+        <item name="colorOnSurface">@color/dark_title</item>
+        <!-- 状态栏 -->
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:navigationBarColor">@color/dark_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- 字体 -->
+        <item name="android:fontFamily">@string/font_roboto</item>
+        <!-- 底部导航 -->
+        <item name="bottomNavigationStyle">@style/BottomNavigation</item>
+    </style>
+
+    <!-- 启动页主题 -->
+    <style name="Theme.FocusLife.Splash" parent="Theme.FocusLife">
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+    </style>
+
+    <!-- 底部导航栏样式 — 深色 -->
+    <style name="BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/dark_secondary</item>
+        <item name="itemTextColor">@color/bottom_nav_color_dark</item>
+        <item name="itemIconTint">@color/bottom_nav_color_dark</item>
+        <item name="elevation">0dp</item>
+        <item name="itemRippleColor">@color/focus_green</item>
+    </style>
+</resources>

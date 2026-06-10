@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ====== 应用名称 ====== -->
+    <string name="app_name">FocusLife</string>
+    <string name="font_roboto">sans-serif</string>
+
+    <!-- ====== Bottom Navigation ====== -->
+    <string name="nav_home">首页</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nav_focus">专注</string>
+    <string name="nav_statistics">统计</string>
+
+    <!-- ====== 首页 ====== -->
+    <string name="greeting_morning">早上好</string>
+    <string name="greeting_afternoon">下午好</string>
+    <string name="greeting_evening">晚上好</string>
+    <string name="greeting_default">你好</string>
+    <string name="greeting_subtitle">今天继续保持专注吧</string>
+    <string name="focus_duration">专注时长</string>
+    <string name="completed_tasks">完成任务</string>
+    <string name="pomodoro_count">番茄数</string>
+    <string name="today_tasks">今日任务</string>
+    <string name="start_focus">开始专注</string>
+    <string name="add_task">添加任务</string>
+    <string name="view_stats">查看统计</string>
+    <string name="no_tasks_today">今天暂无任务</string>
+    <string name="weather_loading">天气加载中…</string>
+    <string name="weather_failed">天气获取失败</string>
+
+    <!-- ====== 任务页 ====== -->
+    <string name="task_title">任务标题</string>
+    <string name="task_description">任务描述</string>
+    <string name="task_priority">优先级</string>
+    <string name="task_category">分类</string>
+    <string name="task_deadline">截止时间</string>
+    <string name="all_tasks">全部</string>
+    <string name="category_study">学习</string>
+    <string name="category_work">工作</string>
+    <string name="category_reading">阅读</string>
+    <string name="category_exercise">运动</string>
+    <string name="category_other">其他</string>
+    <string name="priority_high_label">高</string>
+    <string name="priority_medium_label">中</string>
+    <string name="priority_low_label">低</string>
+    <string name="search_hint">搜索任务…</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="complete">完成</string>
+    <string name="delete_confirm">确定要删除这个任务吗？</string>
+
+    <!-- ====== 专注页 ====== -->
+    <string name="focus_start">开始</string>
+    <string name="focus_pause">暂停</string>
+    <string name="focus_resume">继续</string>
+    <string name="focus_stop">结束</string>
+    <string name="focus_complete">专注完成！</string>
+    <string name="focus_session_done">太棒了，完成了一次专注</string>
+    <string name="select_task">选择关联任务</string>
+    <string name="no_task">无关联任务</string>
+
+    <!-- ====== 统计页 ====== -->
+    <string name="efficiency_score">效率指数</string>
+    <string name="focus_trend">专注趋势</string>
+    <string name="completion_rate">完成率</string>
+    <string name="category_stats">分类统计</string>
+    <string name="week">本周</string>
+    <string name="month">本月</string>
+    <string name="today">今日</string>
+    <string name="excellent">优秀</string>
+    <string name="good">良好</string>
+    <string name="fair">一般</string>
+    <string name="need_improve">待提升</string>
+
+    <!-- ====== 天气 ====== -->
+    <string name="location_default">北京</string>
+
+    <!-- ====== 通用 ====== -->
+    <string name="ok">确定</string>
+    <string name="no_data">暂无数据</string>
+    <string name="loading">加载中…</string>
+</resources>
