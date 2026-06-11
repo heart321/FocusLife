@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 导航图 — Bottom Navigation 四个页面 -->
+<!-- 导航图 — 暗色赛博 Bottom Navigation 4 页面 -->
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -10,28 +10,28 @@
     <fragment
         android:id="@+id/navigation_home"
         android:name="com.focuslife.app.ui.fragment.HomeFragment"
-        android:label="首页"
+        android:label="@string/nav_home"
         tools:layout="@layout/fragment_home" />
 
-    <!-- 任务 -->
+    <!-- 分析 -->
     <fragment
-        android:id="@+id/navigation_tasks"
-        android:name="com.focuslife.app.ui.fragment.TaskFragment"
-        android:label="任务"
-        tools:layout="@layout/fragment_task" />
+        android:id="@+id/navigation_analytics"
+        android:name="com.focuslife.app.ui.fragment.AnalyticsFragment"
+        android:label="@string/nav_analytics"
+        tools:layout="@layout/fragment_analytics" />
 
     <!-- 专注 -->
     <fragment
         android:id="@+id/navigation_focus"
         android:name="com.focuslife.app.ui.fragment.FocusFragment"
-        android:label="专注"
+        android:label="@string/nav_focus"
         tools:layout="@layout/fragment_focus" />
 
-    <!-- 统计 -->
+    <!-- 个人 -->
     <fragment
-        android:id="@+id/navigation_statistics"
-        android:name="com.focuslife.app.ui.fragment.StatisticsFragment"
-        android:label="统计"
-        tools:layout="@layout/fragment_statistics" />
+        android:id="@+id/navigation_profile"
+        android:name="com.focuslife.app.ui.fragment.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
 
 </navigation>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 仪表盘卡片 — 暗色渐变 + 顶部霓虹描边 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 主体背景 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="180"
+                android:startColor="@color/card_dark"
+                android:endColor="@color/surface_dark" />
+            <corners android:radius="@dimen/radius_lg" />
+        </shape>
+    </item>
+    <!-- 顶部霓虹高光线 -->
+    <item android:top="0dp" android:left="0dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <corners android:radius="@dimen/radius_lg" />
+            <stroke
+                android:width="0.5dp"
+                android:color="#15C8FF2E" />
+        </shape>
+    </item>
+</layer-list>

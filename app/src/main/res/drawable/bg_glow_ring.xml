@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 霓虹发光环 — 进度环底层光晕 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="-4dp"
+        android:top="-4dp"
+        android:right="-4dp"
+        android:bottom="-4dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/neon_glow" />
+            <size
+                android:width="@dimen/progress_ring_size"
+                android:height="@dimen/progress_ring_size" />
+        </shape>
+    </item>
+</layer-list>

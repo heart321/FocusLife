@@ -1,74 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ====== FocusLife 主主题（浅色） ====== -->
-    <style name="Theme.FocusLife" parent="Theme.Material3.DayNight.NoActionBar">
+    <!-- ====== FocusLife 暗色赛博主题 ====== -->
+    <style name="Theme.FocusLife" parent="Theme.Material3.Dark.NoActionBar">
         <!-- 主色 -->
-        <item name="colorPrimary">@color/focus_green</item>
-        <item name="colorOnPrimary">@color/black</item>
-        <item name="colorPrimaryContainer">@color/focus_green_light</item>
-        <item name="colorOnPrimaryContainer">@color/black</item>
-        <item name="colorSecondary">@color/study_purple</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/bg_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorOnPrimaryContainer">@color/bg_dark</item>
+        <!-- 辅助色 -->
+        <item name="colorSecondary">@color/secondary</item>
         <item name="colorOnSecondary">@color/white</item>
-        <item name="colorSecondaryContainer">@color/light_purple</item>
-        <item name="colorOnSecondaryContainer">@color/black</item>
-        <!-- 背景 -->
-        <item name="android:colorBackground">@color/light_bg</item>
-        <item name="colorSurface">@color/light_card</item>
-        <item name="colorOnSurface">@color/light_title</item>
-        <!-- 状态栏 -->
-        <item name="android:statusBarColor">@color/light_bg</item>
-        <item name="android:navigationBarColor">@color/light_bg</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorSecondaryContainer">@color/secondary_dark</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <!-- 第三色 -->
+        <item name="colorTertiary">@color/accent_orange</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <!-- 表面 -->
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <!-- 状态栏透明 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowTranslucentStatus">true</item>
         <!-- 字体 -->
-        <item name="android:fontFamily">@string/font_roboto</item>
+        <item name="android:fontFamily">@string/font_inter</item>
         <!-- 底部导航 -->
         <item name="bottomNavigationStyle">@style/BottomNavigation</item>
+        <!-- 涟漪 -->
+        <item name="colorControlHighlight">@color/neon_glow</item>
     </style>
 
-    <!-- 启动页主题 -->
+    <!-- 启动页 -->
     <style name="Theme.FocusLife.Splash" parent="Theme.FocusLife">
-        <item name="android:windowBackground">@color/light_bg</item>
-        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
     </style>
 
-    <!-- 底部导航栏样式 -->
+    <!-- ====== 底部导航栏 — 暗色赛博 ====== -->
     <style name="BottomNavigation" parent="Widget.Material3.BottomNavigationView">
-        <item name="android:background">@color/light_card</item>
-        <item name="itemTextColor">@color/bottom_nav_color_light</item>
-        <item name="itemIconTint">@color/bottom_nav_color_light</item>
+        <item name="android:background">@color/surface_dark</item>
+        <item name="itemTextColor">@color/bottom_nav_color_dark</item>
+        <item name="itemIconTint">@color/bottom_nav_color_dark</item>
         <item name="elevation">0dp</item>
-        <item name="itemRippleColor">@color/focus_green</item>
+        <item name="itemRippleColor">@color/neon_glow</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingTop">8dp</item>
     </style>
 
-    <!-- 新拟态卡片样式 -->
-    <style name="NeuCard" parent="Widget.Material3.CardView.Filled">
-        <item name="cardCornerRadius">@dimen/corner_default</item>
-        <item name="cardElevation">0dp</item>
-        <item name="cardBackgroundColor">@color/light_card</item>
+    <!-- ====== 仪表盘卡片 — 暗色渐变 ====== -->
+    <style name="DashboardCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/card_dark</item>
         <item name="strokeWidth">0dp</item>
     </style>
 
-    <!-- 毛玻璃卡片样式 -->
+    <!-- ====== 毛玻璃卡片 ====== -->
     <style name="GlassCard" parent="Widget.Material3.CardView.Filled">
-        <item name="cardCornerRadius">@dimen/corner_large</item>
-        <item name="cardElevation">0dp</item>
-        <item name="cardBackgroundColor">@color/glass_light_bg</item>
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/glass_bg</item>
         <item name="strokeWidth">1dp</item>
-        <item name="strokeColor">@color/glass_light_border</item>
+        <item name="strokeColor">@color/glass_border</item>
     </style>
 
-    <!-- 胶囊标签 -->
+    <!-- ====== 主按钮 — 霓虹绿 ====== -->
+    <style name="PrimaryButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/bg_dark</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundColor">@color/primary</item>
+    </style>
+
+    <!-- ====== 副按钮 — 紫色轮廓 ====== -->
+    <style name="SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/secondary</item>
+        <item name="strokeColor">@color/secondary</item>
+    </style>
+
+    <!-- 底部导航文字 -->
+    <style name="BottomNavActiveText">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="BottomNavInactiveText">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- ====== 胶囊标签 ====== -->
     <style name="CapsuleChip" parent="Widget.Material3.Chip.Filter">
-        <item name="chipCornerRadius">@dimen/corner_large</item>
+        <item name="chipCornerRadius">@dimen/radius_full</item>
         <item name="android:textSize">@dimen/text_caption</item>
         <item name="chipMinHeight">32dp</item>
-    </style>
-
-    <!-- 主按钮 -->
-    <style name="PrimaryButton" parent="Widget.Material3.Button">
-        <item name="cornerRadius">@dimen/corner_default</item>
-        <item name="android:textSize">@dimen/text_body_large</item>
-        <item name="android:textColor">@color/black</item>
-        <item name="backgroundColor">@color/focus_green</item>
+        <item name="chipBackgroundColor">@color/surface_variant</item>
+        <item name="android:textColor">@color/text_secondary</item>
     </style>
 </resources>

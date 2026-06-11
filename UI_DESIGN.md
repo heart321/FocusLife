@@ -1,774 +1,285 @@
 # UI_DESIGN.md
 
-# FocusLife UI Design Specification
+# Productivity Focus App Design System
 
-Version: 2.0
+## 1. Design Philosophy
 
-------
-
-# 一、设计定位
-
-## 产品名称
-
-FocusLife
-
-## 产品类型
-
-个人效率管理应用
-
-核心功能：
-
-- 番茄钟
-- 任务管理
-- 天气查看
-- 数据统计
+- Dark Cyber Dashboard
+- Neumorphism + Glassmorphism
+- Productivity First
+- Data Visualization Driven
+- Premium SaaS Quality
 
 ------
 
-# 二、设计理念
+# 2. Color System
 
-采用：
+## Primary
 
-```
-Neumorphism（新拟态）
-+
-Glassmorphism（玻璃拟态）
-```
+| Token        | Value   |
+| ------------ | ------- |
+| Primary      | #C8FF2E |
+| PrimaryDark  | #B6FF00 |
+| PrimaryLight | #D4FF4D |
 
-融合设计风格。
+## Secondary
 
-------
+| Token       | Value   |
+| ----------- | ------- |
+| Purple      | #A855F7 |
+| PurpleDark  | #9333EA |
+| PurpleLight | #C084FC |
 
-## 核心气质
+## Accent
 
-```
-轻量
-柔和
-专注
-现代
-科技感
-高效
-```
+| Token  | Value   |
+| ------ | ------- |
+| Orange | #FF8A3D |
+| Danger | #FF6B35 |
 
-------
+## Surface
 
-## 设计目标
+| Token          | Value   |
+| -------------- | ------- |
+| Background     | #12151C |
+| Surface        | #1A1D26 |
+| SurfaceVariant | #202330 |
+| Card           | #25283A |
 
-所有视觉设计必须服务于：
+## Typography Colors
 
-```
-减少干扰
-
-突出核心数据
-
-增强专注感
-
-提升高级感
-```
-
-------
-
-## 风格关键词
-
-```
-Soft UI
-
-Minimal Design
-
-Glass Effect
-
-Dashboard Style
-
-Focus First
-```
+| Token         | Value   |
+| ------------- | ------- |
+| TextPrimary   | #FFFFFF |
+| TextSecondary | #A1A6B3 |
+| TextTertiary  | #7A7F91 |
 
 ------
 
-# 三、视觉风格规范
+# 3. Typography
 
-## 设计原则
+## Font Family
 
-### 1. 无强边框
+Primary:
 
-禁止：
+- HarmonyOS Sans
+- MiSans
+- Inter
 
-```
-粗边框
-强烈描边
-复杂分割线
-```
+## Type Scale
 
-采用：
-
-```
-柔和阴影
-透明层次
-模糊背景
-```
-
-区分模块。
+| Style   | Size |
+| ------- | ---- |
+| Display | 32   |
+| H1      | 28   |
+| H2      | 24   |
+| H3      | 20   |
+| Body    | 16   |
+| Caption | 12   |
 
 ------
 
-### 2. 大圆角设计
+# 4. Spacing System
 
-统一圆角：
-
-```
-16px
-```
-
-大型卡片：
-
-```
-24px
-```
-
-圆形组件：
-
-```
-50%
-```
+4
+8
+12
+16
+24
+32
+40
+48
+64
 
 ------
 
-### 3. 低对比设计
+# 5. Radius System
 
-避免：
-
-```
-刺眼颜色
-高对比背景
-过度装饰
-```
-
-保持视觉舒适。
+XS = 8
+SM = 12
+MD = 16
+LG = 24
+XL = 32
+FULL = 999
 
 ------
 
-# 四、色彩系统
+# 6. Component Specification
 
-# 品牌主色
+## Dashboard Card
 
-## Focus Green
+- Height: 220dp
+- Radius: 24dp
+- Dark Gradient
+- Neon Highlight
 
-```
-#76FF03
-```
+## Progress Ring
 
-用途：
+- Stroke: 12dp
+- Glow Effect
+- Animated Progress
 
-- 环形进度条
-- 主按钮
-- 核心数据高亮
-- 图表主色
-- 专注时长数字
+## FAB
 
-视觉含义：
+56dp × 56dp
 
-```
-活力
-成长
-专注
-效率
+Primary Color
+
+## Bottom Navigation
+
+4 Tabs
+
+- Home
+- Analytics
+- Focus
+- Profile
+
+------
+
+# 7. Material 3 Theme
+
+```kotlin
+val md_theme_light_primary = Color(0xFFC8FF2E)
+val md_theme_dark_primary = Color(0xFFC8FF2E)
+
+val md_theme_dark_background = Color(0xFF12151C)
+val md_theme_dark_surface = Color(0xFF1A1D26)
+
+val md_theme_dark_secondary = Color(0xFFA855F7)
+val md_theme_dark_tertiary = Color(0xFFFF8A3D)
 ```
 
 ------
 
-# 功能辅助色
+# 8. Figma Design Tokens
 
-## Study Purple
-
-```
-#673AB7
-```
-
-用途：
-
-- 学习任务
-- 学习统计
-
-------
-
-## Light Purple
-
-```
-#BB86FC
-```
-
-用途：
-
-- 次级进度条
-- 标签背景
-
-------
-
-## Warm Orange
-
-```
-#FF9800
-```
-
-用途：
-
-- 任务数量
-- 待处理提醒
-- 轻警告状态
-
-------
-
-## Danger Red
-
-```
-#FF5252
-```
-
-用途：
-
-- 高优先级
-- 超时任务
-
-------
-
-# 五、中性色系统
-
-## Light Theme
-
-背景：
-
-```
-#F5F7FA
-```
-
-卡片：
-
-```
-#FFFFFF
-```
-
-标题：
-
-```
-#333333
-```
-
-正文：
-
-```
-#666666
-```
-
-辅助文字：
-
-```
-#888888
+```json
+{
+  "color": {
+    "primary": "#C8FF2E",
+    "secondary": "#A855F7",
+    "accent": "#FF8A3D",
+    "background": "#12151C",
+    "surface": "#1A1D26"
+  },
+  "radius": {
+    "sm": 12,
+    "md": 16,
+    "lg": 24
+  }
+}
 ```
 
 ------
 
-## Dark Theme
+# 9. Jetpack Compose Theme.kt
 
-背景：
-
-```
-#121212
-```
-
-次背景：
-
-```
-#1E1E2E
-```
-
-标题：
-
-```
-#FFFFFF
-```
-
-正文：
-
-```
-#DDDDDD
-```
-
-辅助文字：
-
-```
-#AAAAAA
+```kotlin
+private val DarkColors = darkColorScheme(
+    primary = Color(0xFFC8FF2E),
+    secondary = Color(0xFFA855F7),
+    tertiary = Color(0xFFFF8A3D),
+    background = Color(0xFF12151C),
+    surface = Color(0xFF1A1D26)
+)
 ```
 
 ------
 
-# 六、排版系统
+# 10. Flutter ThemeData
 
-## 字体
-
-Android统一使用：
-
-```
-Roboto
-```
-
-备用：
-
-```
-Inter
+```dart
+ThemeData darkTheme = ThemeData(
+  brightness: Brightness.dark,
+  primaryColor: Color(0xFFC8FF2E),
+  scaffoldBackgroundColor: Color(0xFF12151C),
+  cardColor: Color(0xFF1A1D26),
+);
 ```
 
 ------
 
-# 字体层级
+# 11. Tailwind Tokens
 
-## H1
+```css
+:root{
+ --primary:#C8FF2E;
+ --secondary:#A855F7;
+ --accent:#FF8A3D;
 
-页面标题
+ --background:#12151C;
+ --surface:#1A1D26;
 
-```
-24sp
-
-Bold
-```
-
-例如：
-
-```
-早上好，小明
+ --text:#FFFFFF;
+ --text-secondary:#A1A6B3;
+}
 ```
 
 ------
 
-## H2
+# 12. Home Screen High-Fidelity Specification
 
-模块标题
+## Header
 
-```
-18sp
+- Avatar
+- Greeting
+- Weather
+- Date
 
-SemiBold
-```
+## Hero Card
 
-例如：
+72% Progress Ring
 
-```
-今日任务
+Statistics:
 
-专注统计
-```
+- Tasks
+- Focus Time
+- Completion Rate
 
-------
+## Current Projects
 
-## Data
+Cards:
 
-核心数据
+- Work
+- Learning
+- Life
 
-```
-32sp~36sp
+## Analytics Module
 
-Bold
-```
+- Focus Trend Chart
+- Weekly Statistics
+- AI Insights
 
-例如：
+## Floating Action Button
 
-```
-72%
+Center Right
 
-25:00
+Action:
 
-42h15m
-```
+- Create Task
 
-------
+## Bottom Navigation
 
-## Body
-
-正文
-
-```
-14sp~16sp
-```
+Home
+Analytics
+Focus
+Profile
 
 ------
 
-## Caption
-
-辅助说明
-
-```
-12sp~13sp
-```
-
-------
-
-# 七、卡片设计规范
-
-## 卡片风格
-
-采用：
-
-```
-Glassmorphism
-+
-Neumorphism
-```
-
-------
-
-## 浅色模式阴影
-
-```
-box-shadow:
-5px 5px 10px #d1d9e6,
--5px -5px 10px #ffffff;
-```
-
-------
-
-## 深色模式阴影
-
-```
-box-shadow:
-5px 5px 10px #0a0a0a,
--5px -5px 10px #262626;
-```
-
-------
-
-## 毛玻璃效果
-
-背景：
-
-```
-rgba(255,255,255,0.15)
-```
-
-模糊：
-
-```
-backdrop-filter: blur(10px)
-```
-
-边框：
-
-```
-1px solid rgba(255,255,255,0.1)
-```
-
-------
-
-# 八、首页设计
-
-页面：
-
-```
-HomeFragment
-```
-
-------
-
-布局顺序
-
-```
-Greeting Card
-
-Weather Card
-
-Focus Overview
-
-Today's Tasks
-
-Quick Start Focus
-```
-
-------
-
-结构
-
-```
-┌──────────────────────┐
-│ 早上好，小明 👋       │
-│ 今天继续保持专注吧     │
-└──────────────────────┘
-
-┌──────────────────────┐
-│ ☀ 26℃                │
-│ 北京 · 多云           │
-└──────────────────────┘
-
-┌─────────┬────────────┐
-│2h35m    │7/10        │
-│专注时长  │完成任务    │
-└─────────┴────────────┘
-
-┌──────────────────────┐
-│ 今日任务             │
-└──────────────────────┘
-
-┌──────────────────────┐
-│ 开始专注             │
-└──────────────────────┘
-```
-
-------
-
-# 九、任务页面
-
-页面：
-
-```
-TaskFragment
-```
-
-------
-
-功能：
-
-- 搜索
-- 分类
-- 添加
-- 编辑
-- 删除
-
-------
-
-分类标签
-
-```
-全部
-
-学习
-
-工作
-
-运动
-
-阅读
-```
-
-采用：
-
-```
-胶囊标签
-```
-
-------
-
-任务卡片
-
-```
-标题
-
-截止时间
-
-优先级标签
-```
-
-------
-
-# 十、专注页面
-
-页面：
-
-```
-FocusFragment
-```
-
-核心页面。
-
-------
-
-中心区域
-
-大型环形进度条
-
-尺寸：
-
-```
-260dp
-```
-
-------
-
-进度条宽度
-
-```
-10dp
-```
-
-------
-
-主色
-
-```
-#76FF03
-```
-
-------
-
-中央显示
-
-```
-25:00
-```
-
-------
-
-下方按钮
-
-```
-开始
-
-暂停
-
-结束
-```
-
-采用：
-
-```
-圆形悬浮按钮
-```
-
-------
-
-# 十一、统计页面
-
-页面：
-
-```
-StatisticsFragment
-```
-
-------
-
-布局：
-
-Dashboard
-
-------
-
-模块
-
-### 效率指数
-
-```
-87
-
-优秀
-```
-
-------
-
-### 专注趋势
-
-折线图
-
-------
-
-### 完成率
-
-饼图
-
-------
-
-### 分类统计
-
-柱状图
-
-------
-
-图表统一颜色：
-
-```
-#76FF03
-```
-
-------
-
-# 十二、动效规范
-
-## 页面切换
-
-时长：
-
-```
-300ms
-```
-
-------
-
-## 卡片点击
-
-缩放：
-
-```
-0.98
-```
-
-------
-
-## 按钮点击
-
-缩放：
-
-```
-0.95
-```
-
-------
-
-## 番茄钟完成
-
-Lottie动画
-
-持续：
-
-```
-1s
-```
-
-------
-
-# 十三、开发约束
-
-必须实现：
-
-✓ Material Design 3
-
-✓ Java
-
-✓ Android Studio
-
-✓ MVVM
-
-✓ Room
-
-✓ 深色模式
-
-✓ 玻璃拟态效果
-
-✓ 新拟态阴影
-
-✓ 动态天气卡片
-
-✓ Dashboard统计页
-
-------
-
-禁止：
-
-✗ 强描边
-
-✗ 复杂渐变背景
-
-✗ 高饱和大面积色块
-
-✗ 过度动画
-
-✗ 拟物化按钮
-
-------
-
-最终目标：
-
-打造一款具有现代科技感、轻量专注体验和优秀数据可视化能力的个人效率管理应用。
+# 13. AI Coding Prompt
+
+Create a modern Android productivity app using Material 3.
+
+Requirements:
+
+- Dark theme
+- Neon green primary color
+- Neumorphism cards
+- Glassmorphism overlays
+- Animated progress ring
+- Analytics dashboard
+- Bottom navigation
+- Jetpack Compose
+- Responsive layout
+- Premium SaaS quality

@@ -1,32 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 任务列表页布局 -->
+<!-- 任务列表页 — 暗色赛博风格（Profile 页内使用或独立） -->
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/light_bg">
+    android:background="@color/bg_dark">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:padding="@dimen/space_md"
+        android:paddingTop="@dimen/space_3xl">
 
         <!-- 搜索栏 -->
         <androidx.appcompat.widget.SearchView
             android:id="@+id/search_view"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:background="@drawable/bg_neu_card_light"
-            android:queryHint="搜索任务…"
+            android:background="@drawable/bg_dashboard_card"
+            android:queryHint="@string/search_hint"
             app:queryBackground="@android:color/transparent" />
 
         <!-- 分类标签 -->
         <HorizontalScrollView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="@dimen/space_ms"
             android:scrollbars="none">
 
             <LinearLayout
@@ -39,7 +40,7 @@
                     style="@style/CapsuleChip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="全部"
+                    android:text="@string/all_tasks"
                     android:checkable="true" />
 
                 <com.google.android.material.chip.Chip
@@ -47,7 +48,7 @@
                     style="@style/CapsuleChip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="学习"
+                    android:text="@string/category_study"
                     android:checkable="true" />
 
                 <com.google.android.material.chip.Chip
@@ -55,7 +56,7 @@
                     style="@style/CapsuleChip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="工作"
+                    android:text="@string/category_work"
                     android:checkable="true" />
 
                 <com.google.android.material.chip.Chip
@@ -63,7 +64,7 @@
                     style="@style/CapsuleChip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="运动"
+                    android:text="@string/category_exercise"
                     android:checkable="true" />
 
                 <com.google.android.material.chip.Chip
@@ -71,7 +72,7 @@
                     style="@style/CapsuleChip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="阅读"
+                    android:text="@string/category_reading"
                     android:checkable="true" />
             </LinearLayout>
         </HorizontalScrollView>
@@ -81,7 +82,7 @@
             android:id="@+id/recycler_tasks"
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="@dimen/space_ms"
             android:layout_weight="1"
             android:clipToPadding="false"
             android:paddingBottom="72dp" />
@@ -94,9 +95,9 @@
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:contentDescription="添加任务"
+        android:contentDescription="@string/add_task"
         android:src="@android:drawable/ic_input_add"
-        app:backgroundTint="@color/focus_green"
-        app:tint="@color/black" />
+        app:backgroundTint="@color/primary"
+        app:tint="@color/bg_dark" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

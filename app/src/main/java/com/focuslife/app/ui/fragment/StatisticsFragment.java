@@ -39,11 +39,11 @@ public class StatisticsFragment extends Fragment {
     private FragmentStatisticsBinding binding;
     private StatisticsViewModel viewModel;
 
-    // 图表主色
-    private static final int CHART_GREEN = Color.parseColor("#76FF03");
-    private static final int CHART_PURPLE = Color.parseColor("#673AB7");
-    private static final int CHART_ORANGE = Color.parseColor("#FF9800");
-    private static final int CHART_RED = Color.parseColor("#FF5252");
+    // 图表主色 — 暗色赛博主题
+    private static final int CHART_GREEN = Color.parseColor("#C8FF2E");
+    private static final int CHART_PURPLE = Color.parseColor("#A855F7");
+    private static final int CHART_ORANGE = Color.parseColor("#FF8A3D");
+    private static final int CHART_RED = Color.parseColor("#FF6B35");
 
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container,
@@ -138,7 +138,7 @@ public class StatisticsFragment extends Fragment {
         List<BarEntry> entries = new ArrayList<>();
         List<String> labels = new ArrayList<>();
         int[] colors = {CHART_PURPLE, CHART_GREEN, CHART_ORANGE, CHART_RED,
-            Color.parseColor("#BB86FC")};
+            Color.parseColor("#C084FC")};
 
         for (int i = 0; i < counts.size(); i++) {
             TaskDao.CategoryCount cc = counts.get(i);
@@ -173,12 +173,12 @@ public class StatisticsFragment extends Fragment {
 
         List<Integer> colors = new ArrayList<>();
         colors.add(CHART_GREEN);
-        colors.add(Color.parseColor("#DDDDDD"));
+        colors.add(Color.parseColor("#7A7F91"));
 
         PieDataSet dataSet = new PieDataSet(entries, "");
         dataSet.setColors(colors);
         dataSet.setValueTextSize(14f);
-        dataSet.setValueTextColor(Color.BLACK);
+        dataSet.setValueTextColor(Color.WHITE);
         dataSet.setSliceSpace(3f);
 
         PieData pieData = new PieData(dataSet);
